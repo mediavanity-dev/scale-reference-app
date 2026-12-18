@@ -1,0 +1,13 @@
+@font-face{font-family:Jost;font-weight:400;font-display:swap;src:url(fonts/jost-400.woff2) format("woff2")}
+@font-face{font-family:Jost;font-weight:500;font-display:swap;src:url(fonts/jost-500.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:#e5c878;--ink:#251800}
+@media(prefers-color-scheme:dark){:root{--bg:#2d2000;--ink:#ecd9a0}}
+html{background:var(--bg);color:var(--ink);font:400 18px/1.5 Jost,Futura,"Century Gothic",sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0}.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0 6px;padding-top:max(18px,env(safe-area-inset-top))}
+.brand{display:flex;align-items:center;gap:10px;font-weight:500;text-decoration:none;color:inherit}.brand img{width:32px;height:32px;border-radius:8px}
+nav a{color:inherit;margin-left:16px}
+h1{font-weight:500;font-size:38px;line-height:1.1;margin:28px 0 12px}h2{font-weight:500;font-size:21px;margin:34px 0 6px}
+p{margin:0 0 12px}a{color:inherit}.lead{font-size:20px}.date{opacity:.7}
+.card{border-top:1px solid color-mix(in oklab,var(--ink) 30%,transparent);border-bottom:1px solid color-mix(in oklab,var(--ink) 30%,transparent);padding:14px 0;margin:22px 0}
+footer{margin-top:48px;padding:18px 0 40px;opacity:.75;font-size:16px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}footer nav a{margin:0 0 0 16px}

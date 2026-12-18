@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mediavanity-dev.github.io/scale-reference-app/sitemap.xml
